@@ -2,7 +2,7 @@ I am a 3D rigger based in Ecuador and hold a degree in Digital Animation from US
 I furthered my studies at Animum with their Advanced Rigging course for film and video games, 
 and this year I began my Python journey with Alexander Richter's masterclasses. 
 
-You can send me emails to dome.mont@hotmail.com or message me on LinkedIn
+You can send me an email to dome.mont@hotmail.com or message me on LinkedIn
 
 
 <!--
